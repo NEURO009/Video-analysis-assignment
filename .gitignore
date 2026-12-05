@@ -1,0 +1,23 @@
+# Dataset & large media files (downloaded in notebook)
+data/
+UCF101/
+*.avi
+*.mp4
+*.mkv
+*.mov
+*.tar
+*.tar.gz
+*.zip
+
+# Cached feature arrays
+*.npy
+*.npz
+*.pt
+*.pth
+
+# Jupyter & Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
